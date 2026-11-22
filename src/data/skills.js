@@ -21,13 +21,14 @@ export const skills = [
             "FastAPI",
             "Hibernate/JPA, Jackson",
             "REST APIs",
-            "Stripe, third-party integrations",
+            "Stripe, Google Analytics, third-party integrations",
         ]
     },
     {
         category: "Frontend",
         items: [
             "React, React Native, Expo",
+            "Next.js",
             "React Router",
             "TanStack Query",
             "shadcn/ui, Tailwind CSS",
@@ -40,6 +41,7 @@ export const skills = [
         category: "Database",
         items: [
             "SQL",
+            "Supabase",
             "PostgreSQL",
             "SQLite",
             "Relational schema design",
