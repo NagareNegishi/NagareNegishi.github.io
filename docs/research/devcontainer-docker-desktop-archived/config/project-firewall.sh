@@ -1,5 +1,9 @@
 #!/bin/bash
 
+# --- ARCHIVED SNAPSHOT: Docker Desktop devcontainer, recorded 2026-12-19 ---
+# Record of .devcontainer/ as it ran on Docker Desktop (repo on C:\). Not live config.
+# Live config is .devcontainer/. Details: ../README.md
+
 # Standard defensive bash scripting
 set -uo pipefail  # Exit on error, undefined vars, and pipeline failures
 IFS=$'\n\t'       # Stricter word splitting
